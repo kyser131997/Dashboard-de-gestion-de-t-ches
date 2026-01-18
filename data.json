@@ -1,0 +1,101 @@
+{
+    "lists": [
+        {
+            "id": "a4f0e2bc-2243-481d-9681-dc0c9be4cee1",
+            "name": "Courses",
+            "created_at": "2025-12-24T15:06:23.579064",
+            "items": [],
+            "history": {}
+        },
+        {
+            "id": "16e5d956-eeb4-4d0f-a858-198e88064399",
+            "name": "Achats",
+            "created_at": "2025-12-24T15:07:35.846094",
+            "items": [
+                {
+                    "id": "f96a3911-93d8-4e7d-9cf5-056d55363bf7",
+                    "name": "Pomme",
+                    "qty": 3,
+                    "category": "Épicerie",
+                    "priority": "Moyenne",
+                    "note": "",
+                    "done": true,
+                    "due_date": "2025-12-23",
+                    "created_at": "2025-12-24T15:57:04.201372"
+                },
+                {
+                    "id": "5d383fb6-4e6f-4490-8f5f-c95fe66e948c",
+                    "name": "Banane",
+                    "qty": 2,
+                    "category": "Fruits/Légumes",
+                    "priority": "Moyenne",
+                    "note": "",
+                    "done": false,
+                    "due_date": null,
+                    "created_at": "2025-12-29T12:03:04.888667"
+                },
+                {
+                    "id": "ae3bbf82-7e9a-473e-877c-5dd0208c9f42",
+                    "name": "Lait",
+                    "qty": 1,
+                    "category": "Produits laitiers",
+                    "priority": "Basse",
+                    "note": "",
+                    "done": false,
+                    "created_at": "2025-12-24T15:08:43.734515"
+                },
+                {
+                    "id": "08da1dcd-3d6d-4c89-b453-d22e8cc5430f",
+                    "name": "Tomate",
+                    "qty": 2,
+                    "category": "Fruits/Légumes",
+                    "priority": "Moyenne",
+                    "note": "",
+                    "done": false,
+                    "due_date": null,
+                    "created_at": "2026-01-18T20:25:07.575654"
+                }
+            ],
+            "history": {
+                "2000-01-01": [
+                    {
+                        "id": "f96a3911-93d8-4e7d-9cf5-056d55363bf7",
+                        "name": "Pomme",
+                        "qty": 3,
+                        "category": "Épicerie",
+                        "priority": "Moyenne",
+                        "note": "",
+                        "done": true,
+                        "due_date": "2025-12-23",
+                        "created_at": "2025-12-24T15:57:04.201372"
+                    },
+                    {
+                        "id": "5d383fb6-4e6f-4490-8f5f-c95fe66e948c",
+                        "name": "Banane",
+                        "qty": 2,
+                        "category": "Fruits/Légumes",
+                        "priority": "Moyenne",
+                        "note": "",
+                        "done": false,
+                        "due_date": null,
+                        "created_at": "2025-12-29T12:03:04.888667"
+                    },
+                    {
+                        "id": "ae3bbf82-7e9a-473e-877c-5dd0208c9f42",
+                        "name": "Lait",
+                        "qty": 1,
+                        "category": "Produits laitiers",
+                        "priority": "Basse",
+                        "note": "",
+                        "done": false,
+                        "created_at": "2025-12-24T15:08:43.734515"
+                    }
+                ]
+            }
+        }
+    ],
+    "active_list_id": "16e5d956-eeb4-4d0f-a858-198e88064399",
+    "user_xp": 540,
+    "user_level": 6,
+    "last_opened_date": "2026-01-18"
+}
