@@ -1,7 +1,7 @@
-# 🚀 To-Do App Pro — Application de gestion de tâches (Streamlit)
+# 🚀 To-Do App Pro — Dashboard de gestion de tâches (Streamlit)
 
 ## 📌 Présentation
-**To-Do App Pro** est une application web interactive développée en **Python** avec le framework **Streamlit**, permettant de gérer efficacement des listes de tâches et de courses.
+**To-Do App Pro** est un Dashboard interactif développée en **Python** avec le framework **Streamlit**, permettant de gérer efficacement des listes de tâches et de courses.
 
 Le projet répond à un besoin simple mais essentiel : **organiser ses activités quotidiennes**, tout en garantissant une **persistance des données** et une **expérience utilisateur fluide**, sans recourir à une base de données SQL.
 
